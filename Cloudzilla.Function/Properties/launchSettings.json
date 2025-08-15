@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Cloudzilla_Function": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7085",
+      "launchBrowser": false
+    }
+  }
+}
